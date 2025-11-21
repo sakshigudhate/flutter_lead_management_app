@@ -19,7 +19,7 @@ Follow these steps to set up and run the application on your local machine:
 
 1.  **Clone the Repository:**
    
-    git clone [REPLACE_WITH_YOUR_GITHUB_REPO_LINK]
+    git clone (https://github.com/sakshigudhate/flutter_lead_management_app)
     cd lead_manager_app
    
 2.  **Install Dependencies:**
